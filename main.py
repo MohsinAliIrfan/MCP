@@ -1,0 +1,10 @@
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
+def main():
+    print("Hello from mcp-server-demo!")
+
+
+if __name__ == "__main__":
+    main()
